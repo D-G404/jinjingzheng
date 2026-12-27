@@ -1,0 +1,23 @@
+node_modules/
+*.log
+.DS_Store
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+*.tar
+docs/
+.auto-bj-pass/
+config.json
+web-sessions.json
+portal-users.json
+status-cache.json
+cron-state.json
+src/web/public/
+.npmrc
+.worktrees/
+
+# 损坏的旧仓库备份，勿提交
+.git.broken-backup/

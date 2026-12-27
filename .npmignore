@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.DS_Store
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+.npmrc
+docs/
+tests/
+.git/
+.gitignore
